@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a151eec77d4e804d95e78d265a81963, type: 3}
+  m_Name: car_mercedes_s_class
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayHavoc.Vehicles.VehicleData
+  id: car_mercedes_s_class
+  displayName: Mercedes-Benz S-Class
+  description: First class travels in the front seat too.
+  cost: 4500
+  unlockOrder: 7
+  topSpeedModifier: 1.12
+  accelerationModifier: 1.1
+  handlingModifier: 1
+  silhouette: 10
+  category: 1
+  rarity: 1

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a151eec77d4e804d95e78d265a81963, type: 3}
+  m_Name: car_bmw_m8
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayHavoc.Vehicles.VehicleData
+  id: car_bmw_m8
+  displayName: BMW M8
+  description: A grand tourer with a monster under the hood.
+  cost: 3500
+  unlockOrder: 6
+  topSpeedModifier: 1.18
+  accelerationModifier: 1.2
+  handlingModifier: 1.12
+  silhouette: 9
+  category: 2
+  rarity: 1

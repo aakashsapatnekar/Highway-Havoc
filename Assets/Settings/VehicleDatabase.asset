@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fbd0a052edd74c43b6e9d1c14947dc5, type: 3}
+  m_Name: VehicleDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayHavoc.Vehicles.VehicleDatabase
+  vehicles:
+  - {fileID: 11400000, guid: 1b97e719e4af75d48a9e7f17a0aa0b4b, type: 2}
+  - {fileID: 11400000, guid: 988035dc4b9e4d34cab2f794e1faecc4, type: 2}
+  - {fileID: 11400000, guid: 9cb4d186c9addbc49a100a5623fdf82e, type: 2}
+  - {fileID: 11400000, guid: fe85dfd9f72b5c24f8046cadb47fce2e, type: 2}
+  - {fileID: 11400000, guid: 458feb51e9524164b9bf4d627f04e3f0, type: 2}
+  - {fileID: 11400000, guid: 9266d19e4d520884799dd5c2dd3121bf, type: 2}
+  - {fileID: 11400000, guid: 7bb9243671ece964887f45e40e859e85, type: 2}
+  - {fileID: 11400000, guid: d170335022009d04a9545c53fe273f45, type: 2}
+  - {fileID: 11400000, guid: 89dbc698bc2318745a7a2b7f0268ac26, type: 2}
+  - {fileID: 11400000, guid: 95ee50fddf2b0fa4b8efb9f4817a0924, type: 2}
+  - {fileID: 11400000, guid: c867556f59b4500418675f7d5814866b, type: 2}
+  - {fileID: 11400000, guid: 042e5e6b724e29943b7b2f18889e602e, type: 2}
+  - {fileID: 11400000, guid: dd47588f0c234cb4d84b980e1c849422, type: 2}
+  - {fileID: 11400000, guid: dcf8a4313e370ef48b7758d185e609b0, type: 2}
+  - {fileID: 11400000, guid: 1d3176d8023974b49816054c0961a398, type: 2}
+  - {fileID: 11400000, guid: 022a7d7a55f83cf45b86d475c4e7808e, type: 2}

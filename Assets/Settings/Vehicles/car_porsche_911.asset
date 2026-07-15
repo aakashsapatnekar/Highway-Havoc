@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a151eec77d4e804d95e78d265a81963, type: 3}
+  m_Name: car_porsche_911
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayHavoc.Vehicles.VehicleData
+  id: car_porsche_911
+  displayName: Porsche 911
+  description: "Sixty years of the same silhouette \u2014 because it works."
+  cost: 8000
+  unlockOrder: 9
+  topSpeedModifier: 1.22
+  accelerationModifier: 1.2
+  handlingModifier: 1.28
+  silhouette: 5
+  category: 3
+  rarity: 2

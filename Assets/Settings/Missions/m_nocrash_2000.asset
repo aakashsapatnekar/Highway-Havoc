@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd4379cfd4e33104cafaebb7119bfe3f, type: 3}
+  m_Name: m_nocrash_2000
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayHavoc.Missions.MissionData
+  id: m_nocrash_2000
+  displayName: Flawless Driver
+  description: Drive 2 km without crashing.
+  type: 4
+  target: 2000
+  targetVehicleId: 
+  rewardCoins: 300
+  difficulty: 1
+  repeatable: 0
+  sortOrder: 140
+  icon: {fileID: 0}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a151eec77d4e804d95e78d265a81963, type: 3}
+  m_Name: car_toyota_supra_mk5
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayHavoc.Vehicles.VehicleData
+  id: car_toyota_supra_mk5
+  displayName: Toyota Supra MK5
+  description: "The legend returns \u2014 balanced, sharp, and eager."
+  cost: 2600
+  unlockOrder: 5
+  topSpeedModifier: 1.15
+  accelerationModifier: 1.18
+  handlingModifier: 1.18
+  silhouette: 3
+  category: 3
+  rarity: 1
